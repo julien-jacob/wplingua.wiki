@@ -22,14 +22,14 @@ function wplingua_toogle_switcher_on_click() {
 	$html .= '<style id="wplng-style-open-switcher-on-click">';
 
 	// Collapse the dropdown when not explicitly opened
-	$html .= '	.wplng-switcher.style-dropdown .switcher-content:hover .wplng-languages {';
-	$html .= '		height: 0;';
-	$html .= '	}';
+	$html .= '.wplng-switcher.style-dropdown .switcher-content:hover .wplng-languages {';
+	$html .= '	height: 0;';
+	$html .= '}';
 
 	// Expand the dropdown when the custom class is added
-	$html .= '	.wplng-switcher.style-dropdown .switcher-content.wplng-custom-open .wplng-languages {';
-	$html .= '		height: auto;';
-	$html .= '	} ';
+	$html .= '.wplng-switcher.style-dropdown .switcher-content.wplng-custom-open .wplng-languages {';
+	$html .= '	height: auto;';
+	$html .= '} ';
 
 	// End CSS
 	$html .= '</style>' . PHP_EOL;
