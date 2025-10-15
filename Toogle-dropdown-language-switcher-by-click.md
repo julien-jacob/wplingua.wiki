@@ -3,6 +3,10 @@ This hook allows the opening and closing of the language switcher in dropdown mo
 This hook injects both CSS and JavaScript into the `<head>` section of your website, allowing the dropdown to open when clicked and optionally close when clicking outside of it. The behavior is configurable through the `$close_on_click_outside variable`, which lets you decide whether the dropdown should close automatically when the user interacts outside the switcher.
 
 ```php
+/**
+ * Open and close the language switcher in dropdown mode by clicks
+ * Documentation: https://github.com/julien-jacob/wplingua/wiki/Toogle-dropdown-language-switcher-by-click/
+ */
 add_action( 'wp_head', 'wplingua_toogle_switcher_on_click', 20 );
 function wplingua_toogle_switcher_on_click() {
 
@@ -61,7 +65,7 @@ function wplingua_toogle_switcher_on_click() {
 	 */
 
 	// Remove all tabulations from the $html variable
-	$html = str_replace("\t", "", $html);
+	$html = str_replace( "\t", '', $html );
 
 	echo $html;
 }
