@@ -24,3 +24,16 @@ If you are looking for the plugin itself, general features or installation instr
 ### Recipes
 
 - [Toggle dropdown language switcher by click](Repices/Toogle-dropdown-language-switcher-by-click.md) · Open/close the dropdown switcher on click instead of hover.
+
+---
+
+## User documentation
+
+This wiki covers the **developer** documentation of wpLingua. For the **user** documentation (installation, configuration, editing translations, customizing the switcher...), visit [wplingua.com/documentation](https://wplingua.com/documentation/):
+
+- [How to install wpLingua plugin?](https://wplingua.com/documentation/user/how-to-install-wplingua-plugin/)
+- [How to configure wpLingua plugin?](https://wplingua.com/documentation/user/how-to-configure-wplingua-plugin/)
+- [How to edit translations with wpLingua?](https://wplingua.com/documentation/user/how-to-edit-translations-with-wplingua/)
+- [How to customize the language switcher?](https://wplingua.com/documentation/user/how-to-customize-the-language-switcher/)
+- [How and why use the "private language" mode?](https://wplingua.com/documentation/user/private-language-mode/)
+- [How to update the wpLingua plugin?](https://wplingua.com/documentation/user/how-to-update-the-wplingua-plugin/)
