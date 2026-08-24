@@ -62,7 +62,7 @@ Wraps the enclosed content in a `<span class="notranslate">` element. The `.notr
 ```
 
 **Related:**
-- [wplng_selector_exclude filter](hooks.md#wplng_selector_exclude) — the `.notranslate` class is part of the default excluded selectors list.
+- [wplng_selector_exclude filter](hooks.md#wplng_selector_exclude) · the `.notranslate` class is part of the default excluded selectors list.
 
 ---
 
@@ -91,4 +91,4 @@ This shortcode is also documented with additional context and examples in [Conte
 ```
 
 **Related:**
-- [Content by Language](Classic-uses/Content-by-Language.md#shortcode) — full walkthrough of this shortcode alongside the `wplng_intercepted_html` / `wplng_translated_html` hooks.
+- [Content by Language](Classic-uses/Content-by-Language.md#shortcode) · full walkthrough of this shortcode alongside the `wplng_intercepted_html` / `wplng_translated_html` hooks.

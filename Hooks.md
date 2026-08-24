@@ -1203,7 +1203,7 @@ add_filter( 'wplng_attr_lang_id_to_replace', function ( $rules ) {
 **File:** `wplingua.php` (also referenced in `inc/admin/option-page.php`)
 
 **Description:**
-wpLingua does not officially support WordPress multisite installations. When a multisite is detected, the plugin refuses to bootstrap and displays an admin notice. Returning `true` on this filter bypasses **both** the loading guard and the admin notice. This does **not** make wpLingua officially compatible with multisite — use at your own risk.
+wpLingua does not officially support WordPress multisite installations. When a multisite is detected, the plugin refuses to bootstrap and displays an admin notice. Returning `true` on this filter bypasses **both** the loading guard and the admin notice. This does **not** make wpLingua officially compatible with multisite · use at your own risk.
 
 **Declaration:**
 ```php
