@@ -141,7 +141,7 @@ Determines whether a given URL should be processed/translated by wpLingua (admin
 **Declaration:**
 ```php
 function wplng_url_is_translatable( $url = '' ) {
-	...
+	// ...
 	return apply_filters(
 		'wplng_url_is_translatable',
 		wplng_url_is_translatable_no_filter( $url ),
@@ -179,7 +179,7 @@ Returns the list of regular expressions (built from the plugin's "Excluded URLs"
 **Declaration:**
 ```php
 function wplng_get_url_exclude_regex() {
-	...
+	// ...
 	$url_exclude = apply_filters(
 		'wplng_url_exclude_regex',
 		$url_exclude
@@ -215,7 +215,7 @@ Applied to the result of `wplng_get_url_original()`, which strips the language s
 **Declaration:**
 ```php
 function wplng_get_url_original( $url = '' ) {
-	...
+	// ...
 	$url = apply_filters(
 		'wplng_url_original',
 		$url
@@ -250,7 +250,7 @@ Determines whether a given URL points to an XML sitemap (`sitemap.xml`, `sitemap
 **Declaration:**
 ```php
 function wplng_url_is_sitemap_xml( $url = '' ) {
-	...
+	// ...
 	return apply_filters( 'wplng_url_is_sitemap_xml', $is_sitemap, $url );
 }
 ```
@@ -283,7 +283,7 @@ Filters the "context" value (the calling page URL) sent to the wpLingua translat
 ```php
 function wplng_get_context() {
 	$context = 'UNKNOW';
-	...
+	// ...
 	return apply_filters(
 		'wplng_api_call_translate_context',
 		$context
@@ -463,7 +463,7 @@ Filters the switcher's "insert" position (e.g. `bottom-center`), as configured i
 **Declaration:**
 ```php
 function wplng_get_switcher_insert() {
-	...
+	// ...
 	$insert = apply_filters(
 		'wplng_switcher_insert',
 		$insert
@@ -496,7 +496,7 @@ Filters the switcher's theme (e.g. `light-simple-smooth`).
 **Declaration:**
 ```php
 function wplng_get_switcher_theme() {
-	...
+	// ...
 	$theme = apply_filters(
 		'wplng_switcher_theme',
 		$theme
@@ -529,7 +529,7 @@ Filters the switcher's display style (e.g. `list`, `dropdown`, `block`).
 **Declaration:**
 ```php
 function wplng_get_switcher_style() {
-	...
+	// ...
 	$style = apply_filters(
 		'wplng_switcher_style',
 		$style
@@ -564,7 +564,7 @@ Filters how language names are displayed in the switcher (e.g. `original`, id-ba
 **Declaration:**
 ```php
 function wplng_get_switcher_name_format() {
-	...
+	// ...
 	$name_format = apply_filters(
 		'wplng_switcher_name_format',
 		$name_format
@@ -634,7 +634,7 @@ Filters the flag image URL used for the website's original language, as returned
 **Declaration:**
 ```php
 function wplng_get_language_website_flag() {
-	...
+	// ...
 	$website_flag = apply_filters( 'wplng_language_website_flag', $website_flag );
 
 	return esc_url( $website_flag );
@@ -1026,7 +1026,7 @@ $wplng_data_attr_json_to_translate = apply_filters(
 			'attr'     => 'data-et-multi-view',
 			'selector' => '[data-et-multi-view]',
 		),
-		...
+		// ...
 	)
 );
 ```
@@ -1064,7 +1064,7 @@ $wplng_data_attr_text_to_translate = apply_filters(
 			'attr'     => 'alt',
 			'selector' => '[alt]',
 		),
-		...
+		// ...
 	)
 );
 ```
@@ -1139,7 +1139,7 @@ $wplng_data_attr_url_to_translate = apply_filters(
 			'attr'     => 'href',
 			'selector' => 'a[href]',
 		),
-		...
+		// ...
 	)
 );
 ```
@@ -1177,7 +1177,7 @@ $wplng_data_attr_lang_id_to_replace = apply_filters(
 			'attr'     => 'lang',
 			'selector' => 'html',
 		),
-		...
+		// ...
 	)
 );
 ```
@@ -1212,7 +1212,7 @@ if ( ! empty( wplng_get_incompatible_plugins() )
 	|| ( is_multisite()
 		&& ! apply_filters( 'wplng_bypass_multisite_incompatibility', false )
 	)
-	...
+	// ...
 ) {
 	return;
 }
