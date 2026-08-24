@@ -1,5 +1,3 @@
-# wpLingua Hooks
-
 This page documents all the actions and filters exposed by wpLingua that you can use in your theme or a custom plugin to customize the translation behavior.
 
 All hooks are prefixed with `wplng_`.
@@ -10,10 +8,6 @@ All hooks are prefixed with `wplng_`.
 
 **Actions**
 - [wplng_initialized](#wplng_initialized)
-
-**Compatibility & Core**
-- [wplng_bypass_multisite_incompatibility](#wplng_bypass_multisite_incompatibility)
-- [wplng_cookie_check](#wplng_cookie_check)
 
 **URL & Slug Translation**
 - [wplng_url_translate](#wplng_url_translate)
@@ -63,6 +57,10 @@ All hooks are prefixed with `wplng_`.
 - [wplng_attr_url_to_translate](#wplng_attr_url_to_translate)
 - [wplng_attr_lang_id_to_replace](#wplng_attr_lang_id_to_replace)
 
+**Compatibility & Core**
+- [wplng_bypass_multisite_incompatibility](#wplng_bypass_multisite_incompatibility)
+- [wplng_cookie_check](#wplng_cookie_check)
+
 ---
 
 ## Actions
@@ -89,71 +87,6 @@ add_action( 'wplng_initialized', function () {
 	// wpLingua is fully loaded and active here
 	error_log( 'wpLingua has been initialized' );
 } );
-```
-
----
-
-## Compatibility & Core
-
-### `wplng_bypass_multisite_incompatibility`
-
-**Type:** Filter
-
-**File:** `wplingua.php` (also referenced in `inc/admin/option-page.php`)
-
-**Description:**
-wpLingua does not officially support WordPress multisite installations. When a multisite is detected, the plugin refuses to bootstrap and displays an admin notice. Returning `true` on this filter bypasses **both** the loading guard and the admin notice. This does **not** make wpLingua officially compatible with multisite — use at your own risk.
-
-**Declaration:**
-```php
-// wplingua.php
-if ( ! empty( wplng_get_incompatible_plugins() )
-	|| ( is_multisite()
-		&& ! apply_filters( 'wplng_bypass_multisite_incompatibility', false )
-	)
-	...
-) {
-	return;
-}
-```
-
-**Usage example:**
-```php
-<?php
-
-// Force wpLingua to run on a multisite install (unsupported)
-add_filter( 'wplng_bypass_multisite_incompatibility', '__return_true' );
-```
-
----
-
-### `wplng_cookie_check`
-
-**Type:** Filter
-
-**File:** `inc/api/translate.php`, `inc/buffering.php`
-
-**Description:**
-Before calling the wpLingua translation API or redirecting a page to its translated slug, wpLingua checks for the presence of the `wplingua` client-side cookie. This avoids sending requests for bots/crawlers that don't execute the front-end JavaScript that sets the cookie. Return `false` to disable this cookie requirement.
-
-**Declaration:**
-```php
-// inc/api/translate.php
-if ( empty( $_COOKIE['wplingua'] )
-	&& apply_filters( 'wplng_cookie_check', true )
-) {
-	global $wplng_class_reload;
-	$wplng_class_reload = true;
-	return array();
-}
-```
-
-**Usage example:**
-```php
-<?php
-
-// Disable the cookie requirement (e.g. for a caching/headless setup)
-add_filter( 'wplng_cookie_check', '__return_false' );
 ```
 
 ---
@@ -1261,3 +1194,67 @@ add_filter( 'wplng_attr_lang_id_to_replace', function ( $rules ) {
 	return $rules;
 } );
 ```
+## Compatibility & Core
+
+### `wplng_bypass_multisite_incompatibility`
+
+**Type:** Filter
+
+**File:** `wplingua.php` (also referenced in `inc/admin/option-page.php`)
+
+**Description:**
+wpLingua does not officially support WordPress multisite installations. When a multisite is detected, the plugin refuses to bootstrap and displays an admin notice. Returning `true` on this filter bypasses **both** the loading guard and the admin notice. This does **not** make wpLingua officially compatible with multisite — use at your own risk.
+
+**Declaration:**
+```php
+// wplingua.php
+if ( ! empty( wplng_get_incompatible_plugins() )
+	|| ( is_multisite()
+		&& ! apply_filters( 'wplng_bypass_multisite_incompatibility', false )
+	)
+	...
+) {
+	return;
+}
+```
+
+**Usage example:**
+```php
+<?php
+
+// Force wpLingua to run on a multisite install (unsupported)
+add_filter( 'wplng_bypass_multisite_incompatibility', '__return_true' );
+```
+
+---
+
+### `wplng_cookie_check`
+
+**Type:** Filter
+
+**File:** `inc/api/translate.php`, `inc/buffering.php`
+
+**Description:**
+Before calling the wpLingua translation API or redirecting a page to its translated slug, wpLingua checks for the presence of the `wplingua` client-side cookie. This avoids sending requests for bots/crawlers that don't execute the front-end JavaScript that sets the cookie. Return `false` to disable this cookie requirement.
+
+**Declaration:**
+```php
+// inc/api/translate.php
+if ( empty( $_COOKIE['wplingua'] )
+	&& apply_filters( 'wplng_cookie_check', true )
+) {
+	global $wplng_class_reload;
+	$wplng_class_reload = true;
+	return array();
+}
+```
+
+**Usage example:**
+```php
+<?php
+
+// Disable the cookie requirement (e.g. for a caching/headless setup)
+add_filter( 'wplng_cookie_check', '__return_false' );
+```
+
+---
