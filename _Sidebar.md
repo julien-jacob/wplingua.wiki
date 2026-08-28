@@ -10,4 +10,4 @@
 - [CSS by Language](https://github.com/julien-jacob/wplingua/wiki/CSS-by-Language)
 
 **Recipes**
-- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
+- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Toogle-dropdown-language-switcher-by-click)

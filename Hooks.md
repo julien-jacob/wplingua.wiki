@@ -548,7 +548,7 @@ add_filter( 'wplng_switcher_style', function ( $style ) {
 } );
 ```
 
-**Related:** [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
+**Related:** [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Toogle-dropdown-language-switcher-by-click)
 
 ---
 
@@ -616,7 +616,7 @@ add_filter( 'wplng_switcher_html', function ( $html, $language_website, $languag
 }, 10, 3 );
 ```
 
-**Related:** [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
+**Related:** [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Toogle-dropdown-language-switcher-by-click)
 
 ---
 

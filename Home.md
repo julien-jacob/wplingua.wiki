@@ -21,7 +21,7 @@ If you are looking for the plugin itself, general features or installation instr
 
 ### Recipes
 
-- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click) · Open/close the dropdown switcher on click instead of hover.
+- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Toogle-dropdown-language-switcher-by-click) · Open/close the dropdown switcher on click instead of hover.
 
 ---
 

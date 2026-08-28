@@ -45,7 +45,7 @@ Full example with every parameter:
 **Related:**
 - [wplng_switcher_html filter](https://github.com/julien-jacob/wplingua/wiki/hooks#wplng_switcher_html)
 - [wplng_switcher_style, wplng_switcher_theme, wplng_switcher_name_format filters](https://github.com/julien-jacob/wplingua/wiki/hooks#wplng_switcher_style)
-- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
+- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Toogle-dropdown-language-switcher-by-click)
 
 ---
 
