@@ -125,7 +125,7 @@ add_filter( 'wplng_url_translate', function ( $translated_url ) {
 } );
 ```
 
-**Related:** [wplng_get_url_current_for_language( $language_id )](Useful-Functions.md#wplng_get_url_current_for_language-language_id)
+**Related:** [wplng_get_url_current_for_language( $language_id )](https://github.com/julien-jacob/wplingua/wiki/Useful-Functions#wplng_get_url_current_for_language-language_id)
 
 ---
 
@@ -163,7 +163,7 @@ add_filter( 'wplng_url_is_translatable', function ( $is_translatable, $url ) {
 }, 10, 2 );
 ```
 
-**Related:** [wplng_url_is_translatable( $url )](Useful-Functions.md#wplng_url_is_translatable-url)
+**Related:** [wplng_url_is_translatable( $url )](https://github.com/julien-jacob/wplingua/wiki/Useful-Functions#wplng_url_is_translatable-url)
 
 ---
 
@@ -234,7 +234,7 @@ add_filter( 'wplng_url_original', function ( $original_url ) {
 } );
 ```
 
-**Related:** [wplng_get_url_original()](Useful-Functions.md#wplng_get_url_original)
+**Related:** [wplng_get_url_original()](https://github.com/julien-jacob/wplingua/wiki/Useful-Functions#wplng_get_url_original)
 
 ---
 
@@ -333,7 +333,7 @@ add_filter( 'wplng_intercepted_html', function ( $content ) {
 } );
 ```
 
-**Related:** [Content by Language – Hook on Untranslated HTML](Classic-uses/Content-by-Language.md)
+**Related:** [Content by Language – Hook on Untranslated HTMLhttps://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language)
 
 ---
 
@@ -363,7 +363,7 @@ add_filter( 'wplng_translated_html', function ( $content ) {
 } );
 ```
 
-**Related:** [Content by Language – Hook on Translated HTML](Classic-uses/Content-by-Language.md)
+**Related:** [Content by Language – Hook on Translated HTML](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language)
 
 ---
 
@@ -548,7 +548,7 @@ add_filter( 'wplng_switcher_style', function ( $style ) {
 } );
 ```
 
-**Related:** [Toggle dropdown language switcher by click](Repices/Toogle-dropdown-language-switcher-by-click.md)
+**Related:** [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
 
 ---
 
@@ -616,7 +616,7 @@ add_filter( 'wplng_switcher_html', function ( $html, $language_website, $languag
 }, 10, 3 );
 ```
 
-**Related:** [Toggle dropdown language switcher by click](Repices/Toogle-dropdown-language-switcher-by-click.md)
+**Related:** [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
 
 ---
 
@@ -650,7 +650,7 @@ add_filter( 'wplng_language_website_flag', function ( $flag_url ) {
 } );
 ```
 
-**Related:** [wplng_get_language_website_id()](Useful-Functions.md#wplng_get_language_website_id)
+**Related:** [wplng_get_language_website_id()](https://github.com/julien-jacob/wplingua/wiki/Useful-Functions#wplng_get_language_website_id)
 
 ---
 

@@ -43,9 +43,9 @@ Full example with every parameter:
 ```
 
 **Related:**
-- [wplng_switcher_html filter](hooks.md#wplng_switcher_html)
-- [wplng_switcher_style, wplng_switcher_theme, wplng_switcher_name_format filters](hooks.md#wplng_switcher_style)
-- [Toggle dropdown language switcher by click](Repices/Toogle-dropdown-language-switcher-by-click.md)
+- [wplng_switcher_html filter](https://github.com/julien-jacob/wplingua/wiki/hooks#wplng_switcher_html)
+- [wplng_switcher_style, wplng_switcher_theme, wplng_switcher_name_format filters](https://github.com/julien-jacob/wplingua/wiki/hooks#wplng_switcher_style)
+- [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
 
 ---
 
@@ -62,7 +62,7 @@ Wraps the enclosed content in a `<span class="notranslate">` element. The `.notr
 ```
 
 **Related:**
-- [wplng_selector_exclude filter](hooks.md#wplng_selector_exclude) · the `.notranslate` class is part of the default excluded selectors list.
+- [wplng_selector_exclude filter](https://github.com/julien-jacob/wplingua/wiki/hooks#wplng_selector_exclude) · the `.notranslate` class is part of the default excluded selectors list.
 
 ---
 
@@ -91,4 +91,4 @@ This shortcode is also documented with additional context and examples in [Conte
 ```
 
 **Related:**
-- [Content by Language](Classic-uses/Content-by-Language.md#shortcode) · full walkthrough of this shortcode alongside the `wplng_intercepted_html` / `wplng_translated_html` hooks.
+- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language#shortcode) · full walkthrough of this shortcode alongside the `wplng_intercepted_html` / `wplng_translated_html` hooks.
