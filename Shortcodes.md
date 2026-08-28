@@ -91,4 +91,4 @@ This shortcode is also documented with additional context and examples in [Conte
 ```
 
 **Related:**
-- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language#shortcode) · full walkthrough of this shortcode alongside the `wplng_intercepted_html` / `wplng_translated_html` hooks.
+- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Content-by-Language#shortcode) · full walkthrough of this shortcode alongside the `wplng_intercepted_html` / `wplng_translated_html` hooks.

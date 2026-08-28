@@ -16,8 +16,8 @@ If you are looking for the plugin itself, general features or installation instr
 
 ### Classic uses
 
-- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language) · Display or alter content depending on the current language.
-- [CSS by Language](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/CSS-by-Language) · Write CSS rules that only apply to a given language or text direction.
+- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Content-by-Language) · Display or alter content depending on the current language.
+- [CSS by Language](https://github.com/julien-jacob/wplingua/wiki/CSS-by-Language) · Write CSS rules that only apply to a given language or text direction.
 
 ### Recipes
 

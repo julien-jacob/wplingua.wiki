@@ -333,7 +333,7 @@ add_filter( 'wplng_intercepted_html', function ( $content ) {
 } );
 ```
 
-**Related:** [Content by Language – Hook on Untranslated HTMLhttps://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language)
+**Related:** [Content by Language – Hook on Untranslated HTMLhttps://github.com/julien-jacob/wplingua/wiki/Content-by-Language)
 
 ---
 
@@ -363,7 +363,7 @@ add_filter( 'wplng_translated_html', function ( $content ) {
 } );
 ```
 
-**Related:** [Content by Language – Hook on Translated HTML](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language)
+**Related:** [Content by Language – Hook on Translated HTML](https://github.com/julien-jacob/wplingua/wiki/Content-by-Language)
 
 ---
 

@@ -6,8 +6,8 @@
 - [Shortcodes](https://github.com/julien-jacob/wplingua/wiki/Shortcodes)
 
 **Classic uses**
-- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/Content-by-Language)
-- [CSS by Language](https://github.com/julien-jacob/wplingua/wiki/Classic-uses/CSS-by-Language)
+- [Content by Language](https://github.com/julien-jacob/wplingua/wiki/Content-by-Language)
+- [CSS by Language](https://github.com/julien-jacob/wplingua/wiki/CSS-by-Language)
 
 **Recipes**
 - [Toggle dropdown language switcher by click](https://github.com/julien-jacob/wplingua/wiki/Repices/Toogle-dropdown-language-switcher-by-click)
