@@ -1241,7 +1241,7 @@ Before calling the wpLingua translation API or redirecting a page to its transla
 ```php
 // inc/api/translate.php
 if ( empty( $_COOKIE['wplingua'] )
-	&& apply_filters( 'wplng_cookie_check', true )
+	&& apply_filters( 'wplng_cookie_check', false )
 ) {
 	global $wplng_class_reload;
 	$wplng_class_reload = true;
@@ -1253,8 +1253,8 @@ if ( empty( $_COOKIE['wplingua'] )
 ```php
 <?php
 
-// Disable the cookie requirement (e.g. for a caching/headless setup)
-add_filter( 'wplng_cookie_check', '__return_false' );
+// Enable the cookie requirement
+add_filter( 'wplng_cookie_check', '__return_true' );
 ```
 
 ---
