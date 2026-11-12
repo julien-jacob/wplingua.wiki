@@ -57,6 +57,11 @@ All hooks are prefixed with `wplng_`.
 - [wplng_attr_url_to_translate](#wplng_attr_url_to_translate)
 - [wplng_attr_lang_id_to_replace](#wplng_attr_lang_id_to_replace)
 
+**Translation Eligibility & Heartbeat Cleanup**
+- [wplng_text_is_translatable](#wplng_text_is_translatable)
+- [wplng_heartbeat_delete_translation](#wplng_heartbeat_delete_translation)
+- [wplng_heartbeat_delete_slug](#wplng_heartbeat_delete_slug)
+
 **Compatibility & Core**
 - [wplng_bypass_multisite_incompatibility](#wplng_bypass_multisite_incompatibility)
 - [wplng_cookie_check](#wplng_cookie_check)
@@ -1194,6 +1199,119 @@ add_filter( 'wplng_attr_lang_id_to_replace', function ( $rules ) {
 	return $rules;
 } );
 ```
+
+---
+
+## Translation Eligibility & Heartbeat Cleanup
+
+### `wplng_text_is_translatable`
+
+**Type:** Filter
+
+**File:** `inc/util.php`
+
+**Description:**
+Determines whether a text should be translated. The filter runs after wpLingua's built-in checks and receives their result and the original text. Return `true` or `false` to override that result.
+
+**Parameters:**
+- `$is_translatable` (`bool`): The result of wpLingua's built-in checks.
+- `$text` (`string`): The text being checked.
+
+**Declaration:**
+```php
+function wplng_text_is_translatable( $text ) {
+	return apply_filters(
+		'wplng_text_is_translatable',
+		wplng_text_is_translatable_no_filter( $text ),
+		$text
+	);
+}
+```
+
+**Usage example:**
+```php
+<?php
+
+add_filter( 'wplng_text_is_translatable', function ( $is_translatable, $text ) {
+	// Do not translate generated-page timestamp messages
+	if ( is_string( $text ) && wplng_str_contains( $text, 'The page was generated at ' ) ) {
+		return false;
+	}
+
+	return $is_translatable;
+}, 10, 2 );
+```
+
+---
+
+### `wplng_heartbeat_delete_translation`
+
+**Type:** Filter
+
+**File:** `inc/heartbeat.php`
+
+**Description:**
+Allows code to request deletion of an otherwise valid translation post during the wpLingua heartbeat cleanup. The filter runs only after the translation metadata is valid and its source language matches the website language. Return `true` to permanently delete the post; return `false` to keep it.
+
+**Parameters:**
+- `$delete` (`bool`): Defaults to `false`. Return `true` to request deletion.
+- `$id` (`int`): The translation post ID.
+- `$meta` (`array`): All post metadata, in the format returned by `get_post_meta( $id )`. Values for each metadata key are arrays.
+
+**Declaration:**
+```php
+apply_filters( 'wplng_heartbeat_delete_translation', false, $id, $meta );
+```
+
+**Usage example:**
+```php
+<?php
+
+add_filter( 'wplng_heartbeat_delete_translation', function ( $delete, $id, $meta ) {
+	$source = $meta['wplng_translation_original'][0] ?? '';
+
+	return $delete || ( is_string( $source )
+		&& wplng_str_contains( $source, 'The page was generated at ' )
+	);
+}, 10, 3 );
+```
+
+---
+
+### `wplng_heartbeat_delete_slug`
+
+**Type:** Filter
+
+**File:** `inc/heartbeat.php`
+
+**Description:**
+Allows code to request deletion of an otherwise valid slug post during the wpLingua heartbeat cleanup. The filter runs only after the slug metadata is valid and its source language matches the website language. Return `true` to permanently delete the post; return `false` to keep it.
+
+**Parameters:**
+- `$delete` (`bool`): Defaults to `false`. Return `true` to request deletion.
+- `$id` (`int`): The slug post ID.
+- `$meta` (`array`): All post metadata, in the format returned by `get_post_meta( $id )`. Values for each metadata key are arrays.
+
+**Declaration:**
+```php
+apply_filters( 'wplng_heartbeat_delete_slug', false, $id, $meta );
+```
+
+**Usage example:**
+```php
+<?php
+
+add_filter( 'wplng_heartbeat_delete_slug', function ( $delete, $id, $meta ) {
+	$original_slug = $meta['wplng_slug_original'][0] ?? '';
+
+	return $delete || ( is_string( $original_slug )
+		&& wplng_str_contains( $original_slug, 'temporary-slug' )
+	);
+}, 10, 3 );
+```
+
+---
+
 ## Compatibility & Core
 
 ### `wplng_bypass_multisite_incompatibility`
