@@ -62,6 +62,9 @@ All hooks are prefixed with `wplng_`.
 - [wplng_heartbeat_delete_translation](#wplng_heartbeat_delete_translation)
 - [wplng_heartbeat_delete_slug](#wplng_heartbeat_delete_slug)
 
+**Cache**
+- [wplng_allow_clear_website_cache](#wplng_allow_clear_website_cache)
+
 **Compatibility & Core**
 - [wplng_bypass_multisite_incompatibility](#wplng_bypass_multisite_incompatibility)
 - [wplng_cookie_check](#wplng_cookie_check)
@@ -1308,6 +1311,39 @@ add_filter( 'wplng_heartbeat_delete_slug', function ( $delete, $id, $meta ) {
 		&& wplng_str_contains( $original_slug, 'temporary-slug' )
 	);
 }, 10, 3 );
+```
+
+---
+
+## Cache
+
+### `wplng_allow_clear_website_cache`
+
+**Type:** Filter
+
+**File:** `inc/cache.php`
+
+**Description:**
+Determines whether `wplng_clear_website_cache()` should clear the WordPress object cache and caches from detected caching plugins and services. Defaults to `true`. Return `false` to prevent the website cache from being cleared.
+
+**Declaration:**
+```php
+function wplng_clear_website_cache() {
+	if ( apply_filters( 'wplng_allow_clear_website_cache', true ) === false ) {
+		return;
+	}
+
+	// Clear WordPress and detected plugin/service caches
+	// ...
+}
+```
+
+**Usage example:**
+```php
+<?php
+
+// Prevent wpLingua from clearing website caches
+add_filter( 'wplng_allow_clear_website_cache', '__return_false' );
 ```
 
 ---
